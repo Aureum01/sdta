@@ -1,0 +1,2 @@
+[console_scripts]
+sdta = sdta.cli:main

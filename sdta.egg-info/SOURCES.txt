@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+sdta.egg-info/PKG-INFO
+sdta.egg-info/SOURCES.txt
+sdta.egg-info/dependency_links.txt
+sdta.egg-info/entry_points.txt
+sdta.egg-info/requires.txt
+sdta.egg-info/top_level.txt

@@ -1,0 +1,38 @@
+[build-system]
+requires      = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "sdta"
+version         = "0.1.0"
+description     = "CLI and Python client for the US State Department SDTA Affairs Data API"
+readme          = "README.md"
+license         = { text = "MIT" }
+requires-python = ">=3.10"
+keywords        = ["travel", "advisory", "state-department", "sdta", "risk", "intelligence"]
+classifiers     = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "httpx>=0.27",
+]
+
+[project.scripts]
+sdta = "sdta.cli:main"
+
+[project.urls]
+Homepage   = "https://github.com/Aureum01/sdta"
+Repository = "https://github.com/Aureum01/sdta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sdta*", "state_department*"]
